@@ -1,0 +1,25 @@
+{
+  "name": "mt2_labexam",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nitish0058/MT2_Labexam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nitish0058/MT2_Labexam/issues"
+  },
+  "homepage": "https://github.com/nitish0058/MT2_Labexam#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0"
+  }
+}
